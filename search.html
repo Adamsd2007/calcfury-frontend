@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Search CalcFury AI Tools & Blog</title>
+  <meta name="description" content="Search CalcFury AI tools and creator blog posts for YouTube, TikTok, Instagram, X, LinkedIn, and SEO.">
+  <meta name="robots" content="index,follow">
+  <link rel="canonical" href="https://www.calcfury.com/search.html">
+  <meta property="og:title" content="Search CalcFury AI Tools & Blog">
+  <meta property="og:description" content="Find AI tools and creator blog posts by title.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://www.calcfury.com/search.html">
+  <meta property="og:image" content="https://www.calcfury.com/assets/img/hero-illustration.svg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="/assets/css/styles.css">
+  <link href="https://cdn.jsdelivr.net/npm/remixicon/fonts/remixicon.css" rel="stylesheet">
+  <!-- Google AdSense Verification Only -->
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXXXXXXXXX"
+     crossorigin="anonymous"></script>
+  <!-- End Verification -->
+  <style>
+    .search-panel {padding:24px;border-radius:16px;background:var(--surface, #fff);box-shadow:0 10px 30px rgba(0,0,0,0.08);margin-bottom:24px;}
+    .search-panel form {display:flex;gap:12px;flex-wrap:wrap;}
+    .search-panel input {flex:1;min-width:220px;}
+    .results-layout {display:grid;gap:16px;}
+    .result-card {display:block;padding:16px;border-radius:14px;text-decoration:none;color:inherit;transition:transform 0.15s ease, box-shadow 0.15s ease;}
+    .result-card:hover {transform:translateY(-3px);box-shadow:0 12px 30px rgba(0,0,0,0.08);}
+    .pill {display:inline-block;padding:4px 10px;border-radius:999px;background:var(--accent, #1d74f5);color:#fff;font-size:12px;font-weight:600;letter-spacing:0.3px;}
+    .result-meta {display:flex;justify-content:space-between;align-items:center;margin-bottom:6px;gap:8px;}
+    .result-list {display:grid;gap:12px;}
+    .empty-state {text-align:center;margin-top:18px;color:var(--muted, #6b7280);}
+    @media (min-width: 960px) {.results-layout {grid-template-columns:1fr 1fr;}}
+  </style>
+</head>
+<body>
+  <header class="cf-header sticky premium-header">
+    <nav class="cf-nav container">
+      <a href="/index.html" class="cf-brand">
+        <img src="/assets/img/logo.svg" alt="CalcFury" class="cf-logo">
+        <span class="brand-text">CalcFury Creator Hub</span>
+      </a>
+      <button class="cf-mobile-toggle" aria-label="Toggle menu">
+        <i class="ri-menu-line"></i>
+      </button>
+      <div class="cf-links">
+        <a href="/index.html">Home</a>
+        <a href="/ai-tools/index.html">Tools</a>
+        <a href="/blog/index.html">Blog</a>
+        <a href="/about.html">About</a>
+        <a href="/contact.html">Contact</a>
+      </div>
+      <div class="cf-right">
+        <label class="cf-dark-toggle">
+          <input type="checkbox" id="darkToggle">
+          <i class="ri-moon-line"></i>
+        </label>
+        <a href="/ai-tools/index.html" class="header-cta">Start</a>
+      </div>
+    </nav>
+  </header>
+  <main>
+    <div class="page-wrapper">
+      <nav class="breadcrumbs">
+        <a href="/index.html">Home</a> > <span>Search</span>
+      </nav>
+      <div class="hero-mini">
+        <h1>Search CalcFury</h1>
+        <p>Find AI tools and creator blog posts by title.</p>
+      </div>
+      <section class="search-panel">
+        <form id="searchForm">
+          <input id="searchInput" type="search" placeholder="Search by title (e.g., YouTube, TikTok, captions)" aria-label="Search CalcFury">
+          <button class="btn btn-primary" type="submit">Search</button>
+        </form>
+        <p id="resultSummary" class="muted" style="margin-top:10px;">Start typing to search tools and posts.</p>
+      </section>
+      <section class="results-layout">
+        <div>
+          <div class="section-title" style="margin-bottom:12px;">AI Tools</div>
+          <div id="toolResults" class="result-list"></div>
+        </div>
+        <div>
+          <div class="section-title" style="margin-bottom:12px;">Blog Posts</div>
+          <div id="blogResults" class="result-list"></div>
+        </div>
+      </section>
+      <p id="emptyState" class="empty-state" style="display:none;">No results found.</p>
+    </div>
+  </main>
+  <section class="cf-eaat">
+  <div class="container">
+    <h2 class="section-title">Why CalcFury Is Trusted by Creators</h2>
+    <div class="eaat-grid">
+
+      <div class="eaat-card">
+        <h3>🔍 Expertise</h3>
+        <p>All CalcFury tools are built with platform-specific patterns optimized for YouTube, TikTok, Instagram, LinkedIn, Pinterest, and SEO. Every generator is tuned using creator-tested prompts that follow 2025 algorithm signals for CTR, retention, and engagement.</p>
+      </div>
+
+      <div class="eaat-card">
+        <h3>⚙️ Experience</h3>
+        <p>Over 30 AI tools crafted to match real creator workflows—from titles to scripts to SEO clusters. Each tool follows the same framework used by top creators and editors to publish faster and stay consistent.</p>
+      </div>
+
+      <div class="eaat-card">
+        <h3>🔒 Trust & Safety</h3>
+        <p>CalcFury never downloads copyrighted content, never stores personal data, and never exposes API keys client-side. All requests run through your secure backend at <code>/api/...</code>, keeping your workflow safe and compliant with platform policies.</p>
+      </div>
+
+      <div class="eaat-card">
+        <h3>🧭 Authoritativeness</h3>
+        <p>Every output includes platform-safe wording and avoids disallowed claims. Tools are updated regularly based on new creator trends, monetization rules, and search engine updates to maintain accuracy and reliability.</p>
+      </div>
+
+    </div>
+
+    <p class="eaat-note">Updated regularly to match YouTube, TikTok, Instagram, and SEO standards for 2025.</p>
+  </div>
+</section><footer class="cf-footer">
+  <div class="cf-footer-top container">
+    <div class="cf-footer-brand">
+      <img src="/assets/img/logo.svg" alt="CalcFury logo" class="cf-footer-logo">
+      <h3>CalcFury</h3>
+      <p>AI tools for creators — fast, accurate and 100% free.</p>
+    </div>
+
+    <div class="cf-footer-grid">
+      <div class="cf-footer-col">
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="/index.html">Home</a></li>
+          <li><a href="/ai-tools/index.html">Tools</a></li>
+          <li><a href="/blog/index.html">Blog</a></li>
+          <li><a href="/about.html">About</a></li>
+        </ul>
+      </div>
+
+      <div class="cf-footer-col">
+        <h4>Support</h4>
+        <ul>
+          <li><a href="/contact.html">Contact</a></li>
+          <li><a href="/faq.html">FAQ</a></li>
+          <li><a href="/sitemap.xml">Sitemap</a></li>
+        </ul>
+      </div>
+
+      <div class="cf-footer-col">
+        <h4>Legal</h4>
+        <ul>
+          <li><a href="/privacy-policy.html">Privacy Policy</a></li>
+          <li><a href="/terms-of-use.html">Terms of Use</a></li>
+          <li><a href="/cookie-policy.html">Cookie Policy</a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <div class="cf-footer-bottom">
+    <p>Made with ❤️ by CalcFury • © <span id="year"></span> All rights reserved.</p>
+  </div>
+</footer>
+
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+
+
+
+
+
+
+
+
+
+
+
+
+  
+  <script>
+    (function () {
+      var tools = [
+        { title: 'AI YouTube Title Generator', href: '/ai-tools/youtube-title.html' },
+        { title: 'AI YouTube Script Generator', href: '/ai-tools/youtube-script.html' },
+        { title: 'AI YouTube Description Optimizer', href: '/ai-tools/youtube-description.html' },
+        { title: 'AI YouTube Tag Generator', href: '/ai-tools/youtube-tags.html' },
+        { title: 'AI YouTube Keyword Finder', href: '/ai-tools/youtube-keywords.html' },
+        { title: 'YouTube Thumbnail Text Ideas', href: '/ai-tools/youtube-thumbnail.html' },
+        { title: 'AI Shorts Hook & Script Generator', href: '/ai-tools/shorts-script.html' },
+        { title: 'TikTok Hashtag Generator', href: '/ai-tools/tiktok-hashtags.html' },
+        { title: 'TikTok Caption Generator', href: '/ai-tools/tiktok-captions.html' },
+        { title: 'TikTok Viral Hook Generator', href: '/ai-tools/tiktok-viral-hook.html' },
+        { title: 'TikTok Script Generator', href: '/ai-tools/tiktok-script.html' },
+        { title: 'Instagram Caption Generator', href: '/ai-tools/instagram-captions.html' },
+        { title: 'Instagram Hashtag Generator', href: '/ai-tools/instagram-hashtags.html' },
+        { title: 'Instagram Reels Script Generator', href: '/ai-tools/instagram-reels-script.html' },
+        { title: 'Instagram Carousel Content Generator', href: '/ai-tools/instagram-carousels.html' },
+        { title: 'Instagram Post Ideas Generator', href: '/ai-tools/instagram-post-ideas.html' },
+        { title: 'LinkedIn Post Generator', href: '/ai-tools/linkedin-posts.html' },
+        { title: 'LinkedIn Hook Generator', href: '/ai-tools/linkedin-hook.html' },
+        { title: 'X Post Generator', href: '/ai-tools/twitter-tweets.html' },
+        { title: 'X Thread Generator', href: '/ai-tools/twitter-thread.html' },
+        { title: 'X Bio Generator', href: '/ai-tools/twitter-bio.html' },
+        { title: 'Pinterest Title & Description Generator', href: '/ai-tools/pinterest-title-ideas.html' },
+        { title: 'AI SEO Keyword Cluster Generator', href: '/ai-tools/seo-keyword-cluster.html' },
+        { title: 'AI Script Expander', href: '/ai-tools/script-expander.html' },
+        { title: 'AI Script Shortener', href: '/ai-tools/script-shortener.html' },
+        { title: 'AI Content Rewriter', href: '/ai-tools/content-rewriter.html' },
+        { title: 'AI Brand Tone Converter', href: '/ai-tools/brand-tone-converter.html' }
+      ];
+      var blogs = [
+        { title: 'AI Content Workflow for Creators', href: '/blog/ai-content-workflow.html' },
+        { title: 'AI Tools Every Creator Needs in 2025 (Complete List)', href: '/blog/ai-tools-every-creator-needs-2025.html' },
+        { title: 'AI Tools for Creators in 2025', href: '/blog/ai-tools-for-creators.html' },
+        { title: 'How to Script a YouTube Video Using AI (Step-by-Step)', href: '/blog/ai-youtube-script-step-by-step.html' },
+        { title: 'Best Time to Post on Instagram', href: '/blog/best-time-to-post-instagram.html' },
+        { title: 'Best Time to Post on TikTok', href: '/blog/best-time-to-post-tiktok.html' },
+        { title: 'Best Time to Post on YouTube', href: '/blog/best-time-to-post-youtube.html' },
+        { title: 'How to Rewrite Content Without Losing Quality (AI Guide)', href: '/blog/content-rewriting-with-ai.html' },
+        { title: 'How to Write Facebook Ads With AI (Examples + Frameworks)', href: '/blog/facebook-ads-with-ai.html' },
+        { title: 'How to Avoid Copyright Claims as a Creator', href: '/blog/how-to-avoid-copyright-claims.html' },
+        { title: 'How to Grow on YouTube in 2025', href: '/blog/how-to-grow-youtube-2025.html' },
+        { title: 'How to Monetize Instagram in 2025', href: '/blog/how-to-monetize-instagram.html' },
+        { title: 'How to Monetize TikTok in 2025', href: '/blog/how-to-monetize-tiktok.html' },
+        { title: 'How to Monetize YouTube in 2025', href: '/blog/how-to-monetize-youtube.html' },
+        { title: 'Instagram Caption Formulas That Drive Saves and Shares', href: '/blog/instagram-caption-formulas.html' },
+        { title: 'Instagram Captions That Boost Engagement (100+ AI Examples)', href: '/blog/instagram-captions-engagement-2025.html' },
+        { title: 'Instagram Reels Tips for 2025', href: '/blog/instagram-reels-tips.html' },
+        { title: 'The Ultimate Guide to Keyword Clustering (Free AI Tool)', href: '/blog/keyword-clustering-free-ai-tool.html' },
+        { title: 'How to Write High-Converting LinkedIn Posts Using AI', href: '/blog/linkedin-posts-with-ai.html' },
+        { title: 'Pinterest SEO: How to Generate Traffic With AI Pins', href: '/blog/pinterest-seo-ai-pins.html' },
+        { title: 'How to Write Product Descriptions That Convert (AI Templates)', href: '/blog/product-descriptions-that-convert-ai.html' },
+        { title: 'Reels vs TikTok: Which Works Better for Growth?', href: '/blog/reels-vs-tiktok-which-is-better.html' },
+        { title: 'Script Writing for YouTube Shorts', href: '/blog/script-writing-for-shorts.html' },
+        { title: 'SEO for Creators: How to Rank Your Content With AI', href: '/blog/seo-for-creators-with-ai.html' },
+        { title: 'YouTube Shorts vs TikTok: Where to Focus in 2025', href: '/blog/shorts-vs-tiktok.html' },
+        { title: 'TikTok Hashtag Strategy: How to Go Viral in 2025', href: '/blog/tiktok-hashtag-strategy-2025.html' },
+        { title: 'TikTok Hashtag Strategy for 2025', href: '/blog/tiktok-hashtag-strategy.html' },
+        { title: 'TikTok Hooks That Work in 2025', href: '/blog/tiktok-hooks-that-work.html' },
+        { title: 'Top 10 Short-Form AI Tools for Creators (2025 Edition)', href: '/blog/top-short-form-ai-tools-2025.html' },
+        { title: 'UGC Content Ideas Brands Love', href: '/blog/ugc-content-ideas.html' },
+        { title: 'How to Write a Viral TikTok Script in 20 Seconds', href: '/blog/viral-tiktok-script-20-seconds.html' },
+        { title: 'How to Create Viral X Threads Using AI', href: '/blog/viral-twitter-threads-with-ai.html' },
+        { title: 'How to Write Better Scripts With AI (Long & Short Form)', href: '/blog/write-better-scripts-with-ai.html' },
+        { title: 'Designing YouTube Thumbnails That Raise CTR', href: '/blog/youtube-ctr-thumbnails.html' },
+        { title: 'YouTube Description SEO: How to Rank Higher in 2025', href: '/blog/youtube-description-seo-2025.html' },
+        { title: 'YouTube SEO Checklist 2025', href: '/blog/youtube-seo-checklist-2025.html' },
+        { title: 'YouTube Shorts Strategy: Hooks, Scripts & AI Tools', href: '/blog/youtube-shorts-strategy.html' },
+        { title: 'The Ultimate Guide to YouTube Tags (2025 Update)', href: '/blog/youtube-tags-guide-2025.html' },
+        { title: 'YouTube Title Ideas That Boost CTR', href: '/blog/youtube-title-ideas.html' },
+        { title: 'How to Write Viral YouTube Titles in 2025 (With AI Examples)', href: '/blog/youtube-titles-2025.html' }
+      ];
+      var searchInput = document.getElementById('searchInput');
+      var searchForm = document.getElementById('searchForm');
+      var toolResults = document.getElementById('toolResults');
+      var blogResults = document.getElementById('blogResults');
+      var summary = document.getElementById('resultSummary');
+      var emptyState = document.getElementById('emptyState');
+      var params = new URLSearchParams(window.location.search);
+      var initialQuery = params.get('q') || '';
+      searchInput.value = initialQuery;
+      function renderList(items, container, typeLabel) {
+        container.innerHTML = '';
+        items.forEach(function (item) {
+          var link = document.createElement('a');
+          link.className = 'result-card card';
+          link.href = item.href;
+          link.innerHTML = '<div class="result-meta"><span class="pill">' + typeLabel + '</span><i class="ri-arrow-right-up-line"></i></div><h3>' + item.title + '</h3><p>Open ' + (typeLabel === 'Tool' ? 'AI tool' : 'blog post') + '</p>';
+          container.appendChild(link);
+        });
+      }
+      function updateUrl(query) {
+        var newUrl = window.location.pathname + (query ? ('?q=' + encodeURIComponent(query)) : '');
+        window.history.replaceState({}, '', newUrl);
+      }
+      function handleSearch(query) {
+        var term = (query || '').trim();
+        var lower = term.toLowerCase();
+        var matchedTools = term ? tools.filter(function (item) { return item.title.toLowerCase().includes(lower); }) : [];
+        var matchedBlogs = term ? blogs.filter(function (item) { return item.title.toLowerCase().includes(lower); }) : [];
+        var total = matchedTools.length + matchedBlogs.length;
+        renderList(matchedTools, toolResults, 'Tool');
+        renderList(matchedBlogs, blogResults, 'Blog');
+        if (!term) {
+          summary.textContent = 'Start typing to search tools and posts.';
+          emptyState.style.display = 'none';
+          toolResults.innerHTML = '';
+          blogResults.innerHTML = '';
+          return;
+        }
+        summary.textContent = total + ' result' + (total === 1 ? '' : 's') + ' for "' + term + '"';
+        emptyState.style.display = total === 0 ? 'block' : 'none';
+      }
+      searchForm.addEventListener('submit', function (e) {
+        e.preventDefault();
+        var value = searchInput.value || '';
+        updateUrl(value);
+        handleSearch(value);
+      });
+      searchInput.addEventListener('input', function (e) {
+        var value = e.target.value || '';
+        updateUrl(value);
+        handleSearch(value);
+      });
+      handleSearch(initialQuery);
+    })();
+  </script>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
